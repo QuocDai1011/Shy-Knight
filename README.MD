@@ -21,8 +21,8 @@ Người chơi điều khiển hiệp sĩ để tránh quái vật và thu thậ
 
 ## 🖥️ Nền tảng
 
-* Windows (PC)
-* Dự án hiện tại là **source code Unity**
+* Windows (PC) - **hỗ trợ chạy file .exe**
+* Dự án bao gồm cả **source code Unity** (dành cho Developer)
 
 ---
 
